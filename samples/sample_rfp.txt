@@ -1,0 +1,38 @@
+REQUEST FOR PROPOSAL (RFP) NO. DHS-2026-CLOUD-0417
+Department of Regional Infrastructure Services
+Subject: Cloud Migration and Modernization Services
+
+1. BACKGROUND
+The Department seeks a qualified vendor to migrate 40 legacy on-premise applications to a
+cloud-native architecture and provide 24/7 managed operations support for a period of 24 months.
+
+2. BUDGET
+The total contract value shall not exceed $2,400,000 over the base period. Vendors should note
+that supplemental funding for change orders is subject to separate legislative appropriation and
+may not be available. Proposed pricing must be fixed-price for Phase 1 and time-and-materials
+for Phase 2, creating some ambiguity in how blended rates should be presented.
+
+3. SCHEDULE
+Phase 1 (Discovery & Architecture) must be completed within 30 days of contract award.
+Phase 2 (Migration) must achieve full production go-live within 120 days of contract award.
+All 40 applications must be migrated and validated no later than March 1, 2027.
+
+4. PERFORMANCE REQUIREMENTS AND PENALTIES
+The vendor shall maintain 99.9% uptime SLA for all migrated systems post go-live. Failure to
+meet the uptime SLA in any calendar month will result in liquidated damages of $15,000 per
+percentage point below target, withheld from the following month's invoice.
+Any material breach of data security requirements, including unauthorized disclosure of
+constituent data, shall be grounds for immediate termination for cause and forfeiture of the
+final milestone payment.
+Failure to achieve the Phase 1 milestone within the 30-day window will trigger a $10,000 per
+week service credit penalty until the milestone is achieved.
+
+5. TECHNICAL REQUIREMENTS
+Vendor personnel must have demonstrated expertise in: AWS, Kubernetes, Terraform, Python,
+PostgreSQL, and CI/CD pipeline design (Jenkins or GitLab). FedRAMP Moderate authorization
+experience is required. Experience with Generative AI / LLM-based automation for legacy code
+analysis is preferred but not mandatory.
+
+6. SUBMISSION REQUIREMENTS
+Proposals are due no later than 5:00 PM ET on the due date listed in the solicitation portal.
+Late submissions will not be considered under any circumstances.
